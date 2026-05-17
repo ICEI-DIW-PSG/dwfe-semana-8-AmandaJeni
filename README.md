@@ -3,11 +3,12 @@
 Nesta atividade, você fazer exercícios de programação para vai praticar a manipulação de objetos e arrays em JavaScript, passando pela definição de dados em notação **JSON (JavaScript Object Notation)**, acessando propriedades e itens.
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome: Amanda Jeniffer Rubio de Morais
+- Matricula: 917343
 
 ## Prints do console do navegador
 
-<<  COLOQUE A IMAGEM - LISTAGEM DE TÍTULOS - AQUI >>
+![primeira parte](./public/img/img1.png)
+![segunda parte](./public/img/img2.png)
 
-<<  COLOQUE A IMAGEM - PÁGINA COM O RESUMO - AQUI >>
+![resumo](./public/img/resumo.png)
